@@ -33,8 +33,6 @@ Order History shows executed fills and realized P&L for Today or a custom date r
 3. Open **Portfolio** to see the holding and its live P&L. Try selling three shares to see the quantity check, then sell one and confirm that one remains.
 4. Open **Orders** to review the fills. Relaunch the app from the same installation or browser origin and profile to verify that the watchlist, wallet, remaining holding, and orders are restored.
 
-See [WALKTHROUGH.md](WALKTHROUGH.md) for the recording outline.
-
 ## Stress mode and tests
 
 The mock feed uses one-second intervals by default. Stress mode switches to 200 ms, or approximately 50 ticks per second across all ten stocks.

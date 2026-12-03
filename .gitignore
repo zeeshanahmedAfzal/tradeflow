@@ -33,6 +33,9 @@ migrate_working_dir/
 .pub/
 /build/
 
+# Local recording notes
+/WALKTHROUGH.md
+
 # Local credentials and Hive databases
 .env
 .env.*
